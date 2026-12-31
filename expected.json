@@ -1,0 +1,428 @@
+{
+  "note": "폴더별로 나와야 하는 패키지. scope=dev 는 개발용이라 제외 설정이면 나오지 않는다. optional 은 나와도 되고 안 나와도 된다. vulnerable 은 OSV 에 취약점이 등록된 버전인지(2026-12-31 조회).",
+  "folders": {
+    "lock-basic": {
+      "packages": [
+        {
+          "name": "activesupport",
+          "version": "5.2.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "concurrent-ruby",
+          "version": "1.3.8",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "i18n",
+          "version": "1.15.2",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "minitest",
+          "version": "5.27.0",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "rack",
+          "version": "2.0.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "rainbow",
+          "version": "3.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "rake",
+          "version": "12.3.1",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        },
+        {
+          "name": "thread_safe",
+          "version": "0.3.6",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "tzinfo",
+          "version": "1.2.11",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        }
+      ]
+    },
+    "lock-bundler1": {
+      "packages": [
+        {
+          "name": "activesupport",
+          "version": "5.2.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "concurrent-ruby",
+          "version": "1.3.8",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "i18n",
+          "version": "1.14.8",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "minitest",
+          "version": "5.25.4",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "rack",
+          "version": "2.0.2",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "rainbow",
+          "version": "3.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "rake",
+          "version": "12.3.1",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        },
+        {
+          "name": "thread_safe",
+          "version": "0.3.6",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "tzinfo",
+          "version": "1.2.11",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        }
+      ]
+    },
+    "lock-checksums": {
+      "packages": [
+        {
+          "name": "activesupport",
+          "version": "5.2.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "concurrent-ruby",
+          "version": "1.3.8",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "i18n",
+          "version": "1.15.2",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "minitest",
+          "version": "5.27.0",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "rack",
+          "version": "2.0.3",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "rainbow",
+          "version": "3.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "rake",
+          "version": "12.3.1",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        },
+        {
+          "name": "thread_safe",
+          "version": "0.3.6",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "tzinfo",
+          "version": "1.2.11",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        }
+      ]
+    },
+    "lock-gemspec": {
+      "packages": [
+        {
+          "name": "activesupport",
+          "version": "5.2.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "concurrent-ruby",
+          "version": "1.3.8",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "i18n",
+          "version": "1.15.2",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "minitest",
+          "version": "5.27.0",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "rack",
+          "version": "2.0.5",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "rainbow",
+          "version": "3.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "rake",
+          "version": "12.3.1",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        },
+        {
+          "name": "thread_safe",
+          "version": "0.3.6",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "tzinfo",
+          "version": "1.2.11",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        }
+      ],
+      "optional": [
+        "qa-fixture"
+      ]
+    },
+    "lock-platforms": {
+      "packages": [
+        {
+          "name": "activesupport",
+          "version": "5.2.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "concurrent-ruby",
+          "version": "1.3.8",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "i18n",
+          "version": "1.15.2",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "mini_portile2",
+          "version": "2.8.9",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "minitest",
+          "version": "5.27.0",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "nokogiri",
+          "version": "1.16.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "racc",
+          "version": "1.8.1",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "rack",
+          "version": "2.0.4",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "rainbow",
+          "version": "3.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "rake",
+          "version": "12.3.1",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        },
+        {
+          "name": "thread_safe",
+          "version": "0.3.6",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "tzinfo",
+          "version": "1.2.11",
+          "relation": "transitive",
+          "scope": "prod",
+          "vulnerable": false
+        }
+      ]
+    },
+    "nolock-gemfile": {
+      "packages": [
+        {
+          "name": "rack",
+          "version": "2.0.6",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "activesupport",
+          "version": "5.2.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "rainbow",
+          "version": "3.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "rake",
+          "version": "12.3.1",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        }
+      ]
+    },
+    "nolock-gemspec": {
+      "packages": [
+        {
+          "name": "rack",
+          "version": "2.0.7",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "activesupport",
+          "version": "5.2.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "rainbow",
+          "version": "3.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "rake",
+          "version": "12.3.1",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        }
+      ]
+    }
+  }
+}
