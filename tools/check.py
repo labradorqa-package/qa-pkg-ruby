@@ -12,6 +12,10 @@ src = Path(sys.argv[1])
 if src.suffix == '.zip':
     with zipfile.ZipFile(src) as z:
         out = json.loads(z.read(next(n for n in z.namelist() if n.endswith('libraryOutput.json'))))
+        # CMake 의 FetchContent · CPM 결과는 다른 파일에 들어 있다
+        for n in z.namelist():
+            if n.endswith('buildScriptOutput.json'):
+                out['dependencies'] += json.loads(z.read(n))
 else:
     out = json.loads(src.read_text())
 
